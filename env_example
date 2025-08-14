@@ -1,0 +1,32 @@
+# 数据库配置
+DATABASE_URL=postgresql://user:password@localhost:5432/scriptvoice
+REDIS_URL=redis://localhost:6379
+
+# DeepSeek API配置
+DEEPSEEK_API_KEY=sk-50b6b9a829524cb6b5933234939736d9
+DEEPSEEK_BASE_URL=https://api.deepseek.com/v1
+
+# 海螺AI配置
+HAILUO_API_KEY=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJHcm91cE5hbWUiOiLoi4_mopPpkavvvIhaYXlu77yJIiwiVXNlck5hbWUiOiLoi4_mopPpkavvvIhaYXlu77yJIiwiQWNjb3VudCI6IiIsIlN1YmplY3RJRCI6IjE4NzgyMjA3NzQ1MTU0MTc3MjUiLCJQaG9uZSI6IiIsIkdyb3VwSUQiOiIxODc4MjIwNzc0NTExMjIzNDIxIiwiUGFnZU5hbWUiOiIiLCJNYWlsIjoiMzUwMDQ2Njk4OUBxcS5jb20iLCJDcmVhdGVUaW1lIjoiMjAyNS0wOC0xNCAyMDoyNjowMSIsIlRva2VuVHlwZSI6MSwiaXNzIjoibWluaW1heCJ9.xvzZSlztgV7CzeAqsyq3XP0dPcXKwnb2nxWNXr90Pdy5bg2L3Y4U0GaNn6pQFjSJziooCROqwr3nUTaY4FghMLdN3Jz80GfooYFkCEUcvtGOD6Jc_CP5T_7oMquJ4xl6Xveo28iF07h1XqrsB6alYN1yzImpArXGRqEgIEzKpo31fjWnn0lEqzFz6-mF0SdX0YDwrxPTapjXC_SNgSXhKbl-9Nqe9cM_DTmRJUDOwG_3v_ygFEgfN2a52P-0m14oqrIqequHDNvQoYiieHdDRw4NqjjxbrgSoJlNxIArOVFeQp4_y9CqnvnuxkJ3ZMwcgr7Fb4wJ6uoZv2SBgQl3Yg
+HAILUO_GROUP_ID=1878220774511223421
+HAILUO_BASE_URL=https://api.minimax.chat/v1
+
+# 文件存储配置
+UPLOAD_PATH=./uploads
+AUDIO_OUTPUT_PATH=./audio_output
+MAX_FILE_SIZE=52428800
+
+# 安全配置
+SECRET_KEY=your-very-secret-key-change-this-in-production
+ALGORITHM=HS256
+ACCESS_TOKEN_EXPIRE_MINUTES=30
+
+# 应用配置
+APP_NAME="剧本配音助手"
+APP_VERSION="1.0.0"
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+# Celery配置
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0
